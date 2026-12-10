@@ -1,0 +1,8 @@
+[
+  {"name": "  ALICE  ", "age": "19", "group": "fep-23", "score": "8.5"},
+  {"name": "bob", "age": "17", "group": "FeP-23", "score": "9.1"},
+  {"name": "Carol", "age": "21", "group": "fei-22", "score": "7.0"},
+  {"name": "denis", "age": "20", "group": "FeP-23", "score": "9.3"},
+  {"name": "eva ", "age": 22, "group": "FeI-22", "score": 8.5},
+  {"name": "fedir", "age": 18, "group": "fep-23", "score": 6.4}
+]
